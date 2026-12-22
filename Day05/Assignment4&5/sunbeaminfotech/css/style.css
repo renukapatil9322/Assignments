@@ -1,0 +1,121 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+/* Navigation Bar */
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    margin-left: 10px;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* Home Banner */
+.home-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.7),
+                rgba(0, 0, 0, 0.7)),
+                url("https://images.unsplash.com/photo-1519389950473-47ba0277781c");
+    background-size: cover;
+    background-position: center;
+    padding: 120px 20px;
+}
+
+.home-banner h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.home-banner h3 {
+    margin-top: 15px;
+}
+
+.home-banner p {
+    font-size: 20px;
+}
+
+/* Section Headings */
+.section-heading {
+    color: #123456;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Page Banner */
+.page-banner {
+    background-color: #dceeff;
+    padding: 60px 20px;
+}
+
+.page-banner h1 {
+    color: #123456;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* Course Cards */
+.course-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Forms */
+.form-container {
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-container .form-control,
+.form-container .form-select {
+    padding: 10px;
+}
+
+/* Login and Registration */
+.login-section {
+    background-color: #eaf2f8;
+    padding: 60px 15px;
+    min-height: 75vh;
+}
+
+.login-box {
+    max-width: 500px;
+}
+
+/* Footer */
+footer {
+    font-size: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .home-banner {
+        padding: 80px 15px;
+    }
+
+    .home-banner h1 {
+        font-size: 32px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+}
