@@ -1,0 +1,17 @@
+.app {
+    max-width: 620px;
+}
+
+.btn-purple,
+.btn-purple:hover {
+    background-color: #6f2dd8;
+    color: white;
+}
+
+.done span {
+    text-decoration: line-through;
+}
+
+.done {
+    background-color: #e0f5e0;
+}

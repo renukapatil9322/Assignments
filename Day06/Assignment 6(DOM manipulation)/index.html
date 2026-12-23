@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Application</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+    <main class="container app my-5 text-center">
+
+        <div class="card shadow p-4">
+            <h1 class="h2 fw-bold mb-4 d-flex justify-content-center align-items-center gap-2">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M7 8h10M7 13h2M11 13h2M15 13h2M7 17h2M11 17h2M15 17h2"/>
+                </svg>
+                 📅Counter Application
+            </h1>
+
+            <div id="count" class="display bg-body-secondary rounded-4 py-3 fw-bold">0</div>
+
+            <div class="d-flex flex-wrap gap-3 mt-4">
+                <button class="btn btn-danger btn-lg flex-fill" onclick="decrement()">&minus; Decrement</button>
+                <button class="btn btn-success btn-lg flex-fill" onclick="increment()">+ Increment</button>
+                <button class="btn btn-secondary btn-lg flex-fill" onclick="reset()">&#8635; Reset</button>
+            </div>
+        </div>
+
+        <div class="row row-cols-3 g-3 mt-4 fw-bold">
+            <div><div class="card p-3 text-success">5<br>Positive</div></div>
+            <div><div class="card p-3 text-danger">-3<br>Negative</div></div>
+            <div><div class="card p-3">0<br>Zero</div></div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
